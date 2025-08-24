@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Profile Design</title>
+<style>
+	body{
+		margin: 0px;
+	}
+	#mainContainer{
+		/*background-color: red;*/
+		display:flex;
+		#leftContainer{
+			/*background-color: blue;*/
+			width: 30%;
+			height: 300px;
+			img{
+				border: 2px solid black;
+				height: 305px;
+				width: 305 px;
+			}
+		}
+		#rightContainer{
+			/*background-color: yellow;*/
+			text-align: center;
+			width: 50%;
+			height: 300px;
+			border: 5px solid black;
+			box-shadow: 0px 0px 15px black;
+			button{
+				color: white;
+				background-color: black;
+				border-radius: 15px;
+				padding: 5px;
+				
+			}
+		}
+		
+	}
+</style>
+<script>
+	function rohit(){
+		var img1 = document.getElementById("imgs");
+		img1.src = "https://cdn.britannica.com/52/252752-050-2E120356/Cricketer-Rohit-Sharma-2023.jpg";
+		var name1 = document.getElementById("name");
+		name1.innerText = "NAME: ROHIT SHARMA";
+		var gen1 = document.getElementById("gen");
+		gen1.innerText = "GENDER: MALE";
+		var desg1 = document.getElementById("desg");
+		desg1.innerText = "PROFESSTION: CRICKETER";
+		var des1 = document.getElementById("des");
+		des1.innerText = "DESCRIPTION: FAMOUS INDIAN CRICKETER";
+	}
+	function saina(){
+		var img2 = document.getElementById("imgs");
+		img2.src = "https://www.jaitv.com/wp-content/uploads/2021/01/Saina-Nehwal-560x400.jpg"
+		var name2 = document.getElementById("name");
+		name2.innerText = "NAME: SAINA NEHWAL";
+		var gen2 = document.getElementById("gen");
+		gen2.innerText = "GENDER: FEMALE";
+		var desg2 = document.getElementById("desg");
+		desg2.innerText = "PROFESSTION: BADMINTON PLAYER";
+		var des2 = document.getElementById("des");
+		des2.innerText = "DESCRIPTION: FAMOUS INDIAN BADMINTON PLAYER";
+	}
+</script>
+</head>
+<body>
+	<div id = "mainContainer">
+		<div id="leftContainer">
+			<img id = "imgs" src=""
+				alt =  "No image"
+				height = "200px"
+				width = "300px"
+			/>
+		</div>
+		<div id="rightContainer">
+			<h2 id = "name">NAME: </h2>
+			<h2 id = "gen">GENDER: </h2>
+			<h2 id = "desg">PROFESSTION:</h2>
+			<h2 id = "des">DESCRIPTION:</h2>
+			<button onclick = "rohit()">ROHIT</button> &nbsp;&nbsp;
+			<button onclick = "saina()">SANIA</button>
+		</div>
+	</div>
+</body>
+</html>

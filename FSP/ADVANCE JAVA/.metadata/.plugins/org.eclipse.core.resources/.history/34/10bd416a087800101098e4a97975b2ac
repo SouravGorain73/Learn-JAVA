@@ -1,0 +1,44 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>PAGE2</title>
+</head>
+<body>
+	<div style="border: 2px solid black; margin: 50px auto; width: 30%; text-align: center;">
+		<form action="Pinfo.jsp" method="post">
+		<h2 class="text-primary">SEMESTER DETAILS</h2>
+			<select class="form-control" name="sem">
+				<option value="">CHOOSE SEM</option>
+				<option value="first">1st SEM</option>
+				<option value="second">2nd SEM</option>
+				<option value="third">3rd SEM</option>
+				<option value="fourth">4th SEM</option>
+				<option value="fifth">5th SEM</option>
+				<option value="sixth">6th SEM</option>
+				<option value="seventh">7th SEM</option>
+				<option value="eightth">8th SEM</option>
+			</select>
+			<select class="form-control" name="dept">
+				<option value="">CHOOSE DEPARTMENT</option>
+				<option value="cse">CSE</option>
+				<option value="it">IT</option>
+				<option value="ece">ECE</option>
+				<option value="ee">ELECTRICAL</option>
+				<option value="me">MECHANICAL</option>
+				<option value="ce">CIVIL</option>
+			</select>
+			<select class="form-control" name="year">
+				<option value="">CHOOSE YEAR</option>
+				<option value="year1">2023</option>
+				<option value="year2">2024</option>
+				<option value="year3">2025</option>
+				<option value="year4">2026</option>
+			</select>
+			<input style="margin-bottom: 10px" class="btn btn-outline-primary" type="submit" value="CONTINUE"/>
+		</form>
+	</div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+INDEX VERSION 1.4+C:\Learn Programming\Learn JAVA\FSP\ADVANCE JAVA\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+604184280.index
+1982119900.index
+4034464795.index
+1439438028.index
+617243850.index
+2365048902.index
+2307910804.index
+2493416627.index
+1122839536.index
+1744980185.index
+2604034493.index
+3780251410.index
+1423684618.index
+1056562721.index
+4098509645.index
+3491965631.index
+248555232.index
+459397772.index
+2532074244.index
+2187889462.index
+2056316319.index

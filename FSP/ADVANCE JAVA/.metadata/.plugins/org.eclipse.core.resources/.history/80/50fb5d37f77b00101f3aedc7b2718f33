@@ -1,0 +1,9 @@
+package master.dto;
+
+public class OrderDto {
+	private String fid;
+	private String oid;
+	private String uname;
+	private int qty;
+	private String date;
+}

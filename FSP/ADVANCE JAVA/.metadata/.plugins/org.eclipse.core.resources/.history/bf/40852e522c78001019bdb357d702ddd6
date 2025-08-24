@@ -1,0 +1,5 @@
+package master.utilities;
+
+public class ConnectionFactory {
+
+}

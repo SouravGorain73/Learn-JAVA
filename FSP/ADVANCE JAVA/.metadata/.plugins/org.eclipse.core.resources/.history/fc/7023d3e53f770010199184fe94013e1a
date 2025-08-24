@@ -1,0 +1,38 @@
+package master;
+import java.sql.*;
+
+class TestConnection{
+	private Connection cn  = null;
+	private Statement st = null;
+	private ResultSet rs = null;
+	private String select_sql = "select * from Product";
+	public void getData() {
+		try {
+		Class.forName("com.mysql.cj.jdbc.Driver");	//Register and Load JDBC Driver
+		cn = DriverManager.getConnection("jdbc:mysql://localhost:3306/JEEDBS","root","sourav");	//(MACHINE_NAME PORT_NUMBER DATABASE_NAME, USERNAME, PASSWORD)
+		st=cn.createStatement();	//Creating the Statement
+		rs = st.executeQuery(select_sql);	//Execute the query and store the data into Result Set
+		while(rs.next()) {
+			System.out.print(rs.getString(1));
+			System.out.print(rs.getString(2));
+			System.out.print(rs.getInt(3));
+			System.out.print(rs.getDouble(4));
+		}
+		}
+		catch(ClassNotFoundException ce) {
+			ce.printStackTrace();
+		}
+		catch(SQLException se) {
+			se.printStackTrace();
+		}
+	}
+}
+public class Java_Mysql_Connection {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		TestConnection ts = new TestConnection();
+		ts.getData();
+	}
+
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>JAVASCRIPT FUNCTION</title>
+<script>
+	//Normal Function
+	function fn1(){
+		document.write("Normal Function");
+		document.write("<br/>");
+	}
+	
+	fn1();
+	
+	//Parameterized Function + //Function with Return Statement
+	function fn2(x, y){
+		return x+y;
+	}
+	
+	document.write(fn2(3, 4));
+	document.write("<br/>");
+	
+	//Function with Return Statement
+	
+	//function fn2(x, y){
+		//return x+y;
+	//}
+	
+	//document.write(fn2(3, 4));
+	
+	//Annonymous Function(Funtion without name)
+	function fn4(f){
+		f();
+	}
+	
+	//Calling the Annonymous Function
+	fn4(function(){
+		var city = "Kolkata";
+		document.write(city);
+		document.write("<br/>");
+	})
+	
+	
+	//Higher Order and Callback
+	function print(){
+		var desg = "MANAGER";
+		document.write(desg);
+		document.write("<br/>");
+	}
+	function fn5(f){
+		f();
+	}
+	fn5(print);
+	
+	//Function Expression
+	
+	var res = function(){
+		var phno = "56575";
+		document.write(phno);
+	}
+	res();
+</script>
+</head>
+<body>
+	
+</body>
+</html>

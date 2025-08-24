@@ -1,0 +1,20 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>SHOW</title>
+</head>
+<body>
+	ROLL NO: <%=session.getAttribute("roll").toString() %> <br>
+	NAME: <%=session.getAttribute("password").toString() %><br>
+	ADDMISSION YEAR: <%=session.getAttribute("username").toString() %> <br>
+	SEM: <%=session.getAttribute("password").toString() %><br>
+	DEPTARTMENT: <%=session.getAttribute("username").toString() %> <br>
+	CURRENT YEAR: <%=session.getAttribute("password").toString() %> <br>
+	PHONE NO: <%=session.getAttribute("username").toString() %> <br>
+	EMAIL: <%=session.getAttribute("password").toString() %><br>
+	CITY: <%=session.getAttribute("username").toString() %> <br>
+</body>
+</html>

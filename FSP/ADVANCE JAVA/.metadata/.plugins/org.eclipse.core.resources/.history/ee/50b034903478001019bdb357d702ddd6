@@ -1,0 +1,40 @@
+package master.dao;
+import java.sql.*;
+
+import master.dto.FoodDto;
+//import master.ConnectionFactory;
+import master.utilities.ConnectionFactory;
+
+public class FoodDao {
+	private Connection cn  = null;
+//	private Statement st = null;
+	private PreparedStatement ps = null;
+//	private ResultSet rs = null;
+//	private String select_sql = "select * from Product";
+	private String insert_sql = "insert into Foods values(?, ?, ?)";
+//	private String delete_sql = "delete from product where pid=?";
+//	private String update_sql = "update product set pname=?, pqty=?, price=? where pid=?";
+//	private String pname_sql = "select * from product where pname=?";
+	
+	public void insertData(FoodDto fdto) {
+		try {
+//		Class.forName("com.mysql.cj.jdbc.Driver");	//Register and Load JDBC Driver
+//		cn = DriverManager.getConnection("jdbc:mysql://localhost:3306/JEEDBS","root","sourav");	//(MACHINE_NAME PORT_NUMBER DATABASE_NAME, USERNAME, PASSWORD)
+//		ConnectionFactory con = new ConnectionFactory();
+//		cn = con.getConn();
+		ConnectionFactory con = new ConnectionFactory();
+		cn = con.getConn();
+		ps = cn.prepareStatement(insert_sql);
+		ps.setString(1, fdto.getFid());
+		ps.setString(2, fdto.getFname());
+		ps.setDouble(3, fdto.getPrice());
+		ps.executeUpdate();	//Storing Data
+		}
+//		catch(ClassNotFoundException ce) {
+//			ce.printStackTrace();
+//		}
+		catch(SQLException se) {
+			se.printStackTrace();
+		}
+	}
+}

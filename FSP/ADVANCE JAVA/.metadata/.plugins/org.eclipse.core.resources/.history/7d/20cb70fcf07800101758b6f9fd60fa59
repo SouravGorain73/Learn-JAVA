@@ -1,0 +1,30 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>HOME PAGE</title>
+<style>
+	a{
+	color:white;
+	background-color: indigo;
+	text-decoration: none;
+	padding: 20px;
+	}
+</style>
+</head>
+<body>
+	<div style="text-align: center">
+		<img 
+		width="500px"
+		height="500px"
+		alt="FOODAPP"
+		src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiV4hpXN4xeS5JzLdMsYGWH9Y0p05ENjyV06kzraiYGPG7S77E1htm_NjRgMiCfDUXYjI&usqp=CAU">
+		<p>
+		<br><br>
+		<a href="Register.jsp">REGISTER</a> &nbsp; &nbsp; &nbsp;
+		<a href="Login.jsp">LOGIN</a>
+	</div>
+</body>
+</html>

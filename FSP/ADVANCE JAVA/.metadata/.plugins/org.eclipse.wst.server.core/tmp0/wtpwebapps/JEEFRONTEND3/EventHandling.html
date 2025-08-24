@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Event Handling</title>
+<script>
+	function changeH2(){
+		var h2Ref = document.getElementById("domh");
+		h2Ref.innerText = "DOM Manipulation By JAVASCRIPT";
+	}
+	function changeP(){
+		var pRef = document.getElementById("domp");
+		pRef.innerText = "WELCOME TO JAVASCRIPT";
+	}
+	function reset(){
+		var re = document.getElementById("domh");
+		re.innerText = "DOM";
+		var ret = document.getElementById("domp");
+		ret.innerText = "creating dynamic user interface
+			clent side and server side validation
+			it cront end and back end applicationcreating dynamic user interface
+			clent side and server side validation
+			it can communicate front end and back end applicationcreating dynamic user interface
+			clent side and server side validation
+			it can communicate front end and back endg dynamic user interface
+			clent side and server side validation
+			it can communicate front end and back end applicationcreating dynamic user interface
+			clent side and server side validation
+			it can communicate front end and back end applicationcreating dynamic user interface
+			clent side and server side validation
+			it can communicate front end and back endapplication";
+	}
+</script>
+</head>
+<body>
+	<div>
+		<h2 id = "domh">DOM</h2>
+		<p id = "domp">creating dynamic user interface
+		clent side and server side validation
+		it cront end and back end applicationcreating dynamic user interface
+		clent side and server side validation
+		it can communicate front end and back end applicationcreating dynamic user interface
+		clent side and server side validation
+		it can communicate front end and back endg dynamic user interface
+		clent side and server side validation
+		it can communicate front end and back end applicationcreating dynamic user interface
+		clent side and server side validation
+		it can communicate front end and back end applicationcreating dynamic user interface
+		clent side and server side validation
+		it can communicate front end and back endapplication</p>
+		<button onclick="changeP()">Change P</button> &nbsp;&nbsp;
+		<button onclick="changeH2()">Change H2</button> &nbsp;&nbsp;
+		<button onClick="reset()">RESET</button>
+	</div>
+</body>
+</html>
